@@ -1,6 +1,6 @@
 # PSLV Rocket Prototype
 
-This is a 7-slide presentation on a model of ISRO's Polar Satellite Launch Vehicle (PSLV), built by the student team below. It covers what the PSLV is, the physics the model demonstrates (Newton's second and third laws, conservation of momentum, gravity and drag), the seven flight stages from ignition to apogee (400 m) and parachute landing, a simulation video, and how the prototype was built.
+This is a 7-slide presentation, in a dark space theme, on a model of ISRO's Polar Satellite Launch Vehicle (PSLV), built by the student team below. It covers what the PSLV is, the physics the model demonstrates (Newton's second and third laws, conservation of momentum, gravity and drag), the seven flight stages from ignition to apogee (400 m) and parachute landing, a simulation video, and how the prototype was built.
 
 Presented by Kumar Rahul Raj, Kunal Kumar, Dibyanshu Mishra, Praduman Raj, Chirag Agarawal, Priyanshu Raj Mishra, Aditya Raj Saluja, Riju Kumar, Rohit Kumar, Rahul Verma and Aditya Modi.
 
@@ -35,5 +35,5 @@ Go to Settings → Pages, choose to deploy from the `main` branch, root folder. 
 ## Files
 
 - `index.html`: the presentation and its editor
-- `media/`: the prototype photo, the simulation video and the video's cover frame
+- `media/`: the prototype photo, the simulation video (1080p) and the video's cover frame
 - `Rahul Sahab ka Rocket.pptx`: the original PowerPoint deck
