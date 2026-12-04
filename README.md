@@ -35,5 +35,5 @@ Go to Settings → Pages, choose to deploy from the `main` branch, root folder. 
 ## Files
 
 - `index.html`: the presentation and its editor
-- `media/`: the prototype photo, the simulation video (1080p) and the video's cover frame
+- `media/`: the prototype photo, the simulation video (1080p) and its cover frame, plus the animated illustrations: `earth-orbits.svg` and `pslv-stages.svg` (slide 2) and `third-law.svg`, `momentum.svg`, `second-law.svg`, `gravity-drag.svg` (slide 3)
 - `Rahul Sahab ka Rocket.pptx`: the original PowerPoint deck
